@@ -1,0 +1,7 @@
+{
+  "name": "Dreamy Xmas 3D",
+  "description": "A high-performance, interactive 3D Christmas experience featuring instanced geometry, post-processing, and AI gesture control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
